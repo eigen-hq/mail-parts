@@ -1,0 +1,26 @@
+{
+  "name": "@eigen/mail-parts",
+  "version": "0.1.0",
+  "description": "Split a mail into its own words, its signature and the quote below – the signature from its markers, the sender's other mails, the mailbox's own signature, separators and closings (German too). When in doubt it cuts nothing.",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "email-reply-parser": "^3.0.1"
+  },
+  "keywords": [
+    "email",
+    "mail",
+    "signature",
+    "quote",
+    "reply",
+    "parser",
+    "german"
+  ]
+}
